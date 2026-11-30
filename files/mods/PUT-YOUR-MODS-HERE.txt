@@ -1,0 +1,9 @@
+Upload your own mod jars into this folder (files/mods on GitHub).
+
+Every jar here is installed for every player the next time they run the installer.
+Delete a jar here and it's removed from everyone's game on their next run.
+
+Use this for mods that aren't on Modrinth, like Xaero Locator Colors.
+Mods that ARE on Modrinth go in pack.json instead.
+
+(This note itself is never installed.)

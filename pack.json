@@ -1,0 +1,50 @@
+{
+  "name": "Clark's Treehouse",
+  "id": "clarks-treehouse",
+  "version": "2.0.0",
+  "minecraft": "26.3",
+  "loader": "fabric",
+  "memory_gb": 6,
+  "installer": {
+    "version": "2.0.0"
+  },
+  "servers": [
+    {
+      "name": "Clark's Treehouse",
+      "ip": "85.155.121.66:19000"
+    }
+  ],
+  "enable": [
+    "Glow-Ore.zip"
+  ],
+  "shaders_require": ["iris"],
+  "migrate_from": [
+    "my-modpack"
+  ],
+  "mods": [
+    {"id": "opac", "name": "Open Parties and Claims", "required": true, "group": "Server", "description": "Claim land and form parties on the server", "requires": ["forge-config-api-port"], "sha1": "190876f04783118573ad6808ff868ac6576f279d"},
+    {"id": "sodium", "name": "Sodium", "group": "Performance", "description": "Much faster rendering and higher FPS", "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283"},
+    {"id": "distant-horizons", "name": "Distant Horizons", "group": "Performance", "description": "See terrain far past your render distance", "sha1": "310c0363068dfae18e91f799ed671a591b6ad49a"},
+    {"id": "iris", "name": "Iris", "group": "Visuals", "description": "Runs shaders", "requires": ["sodium"], "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c"},
+    {"id": "etf", "name": "Entity Texture Features", "group": "Visuals", "description": "Random and glowing mob textures from resource packs", "sha1": "29f48f42d72007ce13b4678fac5b2ef5986879e4"},
+    {"id": "emf", "name": "Entity Model Features", "group": "Visuals", "description": "Custom mob models from resource packs (Fresh Animations uses this)", "requires": ["etf"], "sha1": "2d076285c7e0671165fc86a827e62ce88ddcd201"},
+    {"id": "continuity", "name": "Continuity", "group": "Visuals", "description": "Connected textures (seamless glass and more)", "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb"},
+    {"id": "stellara", "name": "Stellara", "group": "Visuals", "description": "Custom skyboxes for different biomes", "sha1": "0315aaf0bfe634b47b2744378ecfa5a5d2b94491"},
+    {"id": "capes", "name": "Capes", "group": "Visuals", "description": "See capes from OptiFine, LabyMod and other cape mods", "requires": ["kotlin"], "sha1": "87e14543620887cab4f055ad8d033c165b9fc5b8"},
+    {"id": "xaero-minimap", "name": "Xaero's Minimap", "group": "Maps", "description": "Minimap with waypoints", "sha1": "9b44e5718f9258ed32283a391e19a1d46464188a"},
+    {"id": "xaero-worldmap", "name": "Xaero's World Map", "group": "Maps", "description": "Full-screen world map (press M)", "sha1": "1282302b6c92050cfab7c1db45cf3d92d9a331c5"},
+    {"id": "locator-colors", "name": "Locator Colors", "group": "Maps", "description": "Player names in their locator color in Tab and chat", "sha1": "5bc00b7bef817e00fdb1cdc6d7aff8dc9bd58461"},
+    {"id": "xaero-locator-colors", "name": "Xaero Locator Colors", "group": "Maps", "description": "Locator colors and player heads on Xaero's maps", "requires": ["xaero-minimap", "yacl"], "github": "mods/xaero-locator-colors"},
+    {"id": "zoomify", "name": "Zoomify", "group": "Tools", "description": "Zoom in (hold C)", "requires": ["yacl"], "sha1": "d8ec7d073d20ad570590bc5190eff1afb66d01de"},
+    {"id": "appleskin", "name": "AppleSkin", "group": "Tools", "description": "Shows hunger and saturation from food", "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497"},
+    {"id": "shulkerboxtooltip", "name": "Shulker Box Tooltip", "group": "Tools", "description": "See what's inside shulker boxes", "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6"},
+
+    {"id": "fabric-api", "name": "Fabric API", "required": true, "group": "Libraries", "description": "Needed by almost every mod", "sha1": "65636253571429971f25f5619692e6c1a6362028"},
+    {"id": "forge-config-api-port", "name": "Forge Config API Port", "group": "Libraries", "description": "Settings library", "sha1": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb"},
+    {"id": "kotlin", "name": "Fabric Language Kotlin", "group": "Libraries", "description": "Library for mods written in Kotlin", "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0"},
+    {"id": "yacl", "name": "YetAnotherConfigLib", "group": "Libraries", "description": "Settings screens for other mods", "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d"},
+
+    {"id": "complementary", "name": "Complementary Reimagined", "type": "shader", "modrinth": "complementary-reimagined", "version": "ComplementaryReimagined_r5.10", "enable": true},
+    {"id": "fresh-animations", "name": "Fresh Animations", "type": "resourcepack", "modrinth": "fresh-animations", "version": "FreshAnimations_v1.11.2_26.1", "enable": true}
+  ]
+}
