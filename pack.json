@@ -36,6 +36,7 @@
     {"id": "locator-colors", "name": "Locator Colors", "group": "Maps", "description": "Player names in their locator color in Tab and chat", "sha1": "5bc00b7bef817e00fdb1cdc6d7aff8dc9bd58461"},
     {"id": "xaero-locator-colors", "name": "Xaero Locator Colors", "group": "Maps", "description": "Locator colors and player heads on Xaero's maps", "requires": ["xaero-minimap", "yacl"], "github": "mods/xaero-locator-colors"},
     {"id": "zoomify", "name": "Zoomify", "group": "Tools", "description": "Zoom in (hold C)", "requires": ["yacl"], "sha1": "d8ec7d073d20ad570590bc5190eff1afb66d01de"},
+    {"id": "elytra-trims", "name": "Elytra Trims", "group": "Visuals", "description": "Trims, banner patterns and dyes on your elytra", "requires": ["kotlin"], "modrinth": "elytra-trims", "version": "4.9.6"},
     {"id": "appleskin", "name": "AppleSkin", "group": "Tools", "description": "Shows hunger and saturation from food", "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497"},
     {"id": "shulkerboxtooltip", "name": "Shulker Box Tooltip", "group": "Tools", "description": "See what's inside shulker boxes", "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6"},
     {"id": "tool-trims", "name": "Tool Trims", "required": true, "group": "Server", "description": "Put armor trims on your tools at the smithing table", "requires": ["fabric-api"], "modrinth": "tool-trims-mod", "version": "2.0.14+tt3.0.x+mc26.3"},
